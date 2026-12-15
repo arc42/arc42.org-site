@@ -11,6 +11,11 @@ Links from the keynote **"Thorough Is Faster Than You Think: Methodical Engineer
 
 **Slides:** [speakerdeck.com/gernotstarke/26-12-17-infineon-keynote](https://speakerdeck.com/gernotstarke/26-12-17-infineon-keynote)
 
+<figure>
+  <img src="/images/talks/infineon-sdc-26-wiki-stakeholder-apps.webp" width="1672" height="941" loading="lazy" alt="Comic: one shared Markdown wiki, drawn as a network of linked nodes, feeds four applications. Management (charts and status) and Audit (search and checklists) read it; Dev (task list) and Product design (components and options) read and write it.">
+  <figcaption>One shared Markdown wiki, kept current by agents. Each group reads it through an application made for its own questions: management and audit read, developers and product designers also write.</figcaption>
+</figure>
+
 ## Links from the QR codes
 
 - **Slide 7: Felix' example of "thorough"**<br>
