@@ -1,5 +1,8 @@
 <!-- start custom head snippets -->
 
+<!-- Unlisted pages (e.g. per-talk link lists) set `noindex: true`; pair it with `sitemap: false`. -->
+{% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+
 <!-- No font CDN here on purpose: Libre Caslon Text and Atkinson Hyperlegible
      Next are self-hosted from /assets/fonts/ via _sass/arc42-fonts.scss. -->
 <!-- Plausible reports into this site's own dashboard only. The shared
