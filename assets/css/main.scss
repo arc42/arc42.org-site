@@ -21,6 +21,14 @@ $serif: "Libre Caslon Text", Georgia, serif;
 // small UI text and stay in the hyperlegible sans, overriding the theme default.
 $caption-font-family: $sans-serif;
 
+// Link teal, one step darker than the theme default #2f7d95: that measured
+// 4.68:1 on white but only 4.0-4.4:1 on the tinted panels. #296e83 is 5.75:1
+// on white and at least 4.9:1 on every tint in use (WCAG AA: 4.5:1).
+// Visited links take the muted-text slate; the theme's lighter mix fell
+// below 4:1 on tints.
+$link-color: #296e83;
+$link-color-visited: #55657a;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 

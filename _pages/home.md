@@ -7,7 +7,9 @@ tagline: "Construct, communicate and document. Proven and pragmatic. **Takes the
 ua_strip_top: true
 header:
   overlay_color: "#d7ecf8"
-  overlay_filter: rgba(15, 80, 180, 0.6)
+  # Dark enough for the text on the brightest parts of the photo:
+  # amber kicker 4.5:1, white 6.9:1 (was 2.2:1 and 3.4:1).
+  overlay_filter: rgba(10, 55, 125, 0.8)
   # Same photo as the arc42.de hero (Reichstag dome).
   overlay_image: /images/splash/home-hero-reichstag.webp
   # Link previews need JPEG (LinkedIn/WhatsApp render no WebP), and

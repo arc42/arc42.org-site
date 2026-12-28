@@ -9,6 +9,7 @@ colors:
   neutral-border: "#f2f3f3"
   neutral-border-strong: "#dddddd"
   slate: "#6f777d"
+  link: "#296e83"
   masthead: "#2b3a57"
   on-masthead: "#ffffff"
   amber: "#ffc95c"
@@ -96,6 +97,8 @@ The color palette uses deep navy and slate grey to project professional engineer
 * **Dark Charcoal Text** (#3d4144): High-contrast text color for body paragraphs (contrast ratio > 4.5:1 against white).
 * **Light Grey Border** (#f2f3f3): Thin, subtle borders to separate blocks of content and grid columns.
 * **Slate Grey Theme** (#6f777d): Secondary neutral used for secondary text, sidebars, and subheadings.
+* **Link Teal** (#296e83): Text links. 5.75:1 on white, at least 4.9:1 on the
+  tinted panels. Set as `$link-color` in `assets/css/main.scss`.
 
 ### Masthead band
 * **Masthead Navy** (#2b3a57): The header band, deepened from Navy Ink so the

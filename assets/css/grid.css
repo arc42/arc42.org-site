@@ -50,7 +50,7 @@
    concepts/technologies/decisions) = light blue, badges steel blue vs. navy.
    11+12 stay neutral. */
 .part.fam-req    { background: #edf7ef; }
-.part.fam-req    .part__no { background: var(--arc42-emerald); }
+.part.fam-req    .part__no { background: var(--arc42-green-ink); } /* 7.9:1 with the white number; emerald is 3.4:1 */
 .part.fam-struct { background: #eef5fa; }
 .part.fam-struct .part__no { background: var(--arc42-primary-hover); }
 .part.fam-con    { background: #ebf1f9; }
@@ -171,7 +171,7 @@
   border-radius: 50%;
   border: 1px solid var(--arc42-border);
 }
-.grid-legend__dot--req    { background: var(--arc42-emerald); border-color: var(--arc42-emerald); }
+.grid-legend__dot--req    { background: var(--arc42-green-ink); border-color: var(--arc42-green-ink); }
 .grid-legend__dot--struct { background: var(--arc42-primary-hover); border-color: var(--arc42-primary-hover); }
 .grid-legend__dot--con    { background: var(--arc42-primary); border-color: var(--arc42-primary); }
 
