@@ -290,6 +290,8 @@
    100cqw measures its real width (scrollbar excluded) - no overflow at
    all, no clipping needed. */
 html { overflow-x: clip; }
+/* Long bare URLs (imprint) must wrap: clipped overflow cannot be scrolled to. */
+.page__content { overflow-wrap: break-word; }
 .ua-strip,
 .home-hero,
 .dl-strip,
@@ -323,7 +325,10 @@ html { overflow-x: clip; }
   color: #eaf1f8;
   font-size: 0.92rem;
 }
-.ua-strip a { color: #bcd6f5; font-weight: 700; }
+/* :visited spelled out: the theme's a:visited ties on specificity, loads later
+   and would put dark slate on the navy band. */
+.ua-strip a,
+.ua-strip a:visited { color: #bcd6f5; font-weight: 700; }
 .ua-strip__flag {
   display: inline-flex;
   flex-direction: column;
@@ -744,7 +749,7 @@ a.res-card:focus-visible { outline: var(--arc42-focus-ring); outline-offset: 2px
 .resource-filter span {
   min-width: 1.65rem;
   padding: 0.05rem 0.35rem;
-  color: var(--arc42-slate);
+  color: var(--arc42-text-muted); /* slate measured 4.1:1 on this tint */
   background: #f2f3f3;
   border-radius: 3px;
   font-size: 0.72rem;
@@ -1156,7 +1161,7 @@ a.res-card:focus-visible { outline: var(--arc42-focus-ring); outline-offset: 2px
 }
 .about-person__role {
   margin: 0.25rem 0 1rem;
-  color: var(--arc42-primary-hover);
+  color: var(--arc42-primary); /* steel blue measured 4.2:1 on the card tint */
   font-size: 0.82rem;
   font-weight: 700;
 }
@@ -1271,7 +1276,8 @@ a.res-card:focus-visible { outline: var(--arc42-focus-ring); outline-offset: 2px
 }
 .contact-route h3 { margin: 0 0 0.35rem; color: #f8fafc; font-size: 1.25rem; }
 .contact-route div p { max-width: 58ch; margin: 0; color: #e3e9ef; font-size: 0.9rem; }
-.contact-route > a {
+.contact-route > a,
+.contact-route > a:visited {
   display: inline-flex;
   min-height: 44px;
   align-items: center;
@@ -1280,7 +1286,8 @@ a.res-card:focus-visible { outline: var(--arc42-focus-ring); outline-offset: 2px
   white-space: nowrap;
 }
 .about-contact__privacy { max-width: 70ch; margin: 1.5rem 0 0 auto; color: #d6e0e9; font-size: 0.82rem; }
-.about-contact__privacy a { color: #f8fafc; }
+.about-contact__privacy a,
+.about-contact__privacy a:visited { color: #f8fafc; }
 .about-project__grid {
   display: grid;
   grid-template-columns: 1fr 1fr;

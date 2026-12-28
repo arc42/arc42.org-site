@@ -375,7 +375,21 @@
     font-size: 0.8rem;
   }
 
-  .arc42-nav__toggle { margin-left: 0.5rem; }
+  .arc42-nav__toggle {
+    margin-left: 0.5rem;
+    min-width: 44px;
+    min-height: 2.25rem;   /* same height as the language pill */
+    justify-content: center;
+  }
+}
+/* Small phones (360px Androids, 320px reflow): the row above needs 373px, and
+   html{overflow-x:clip} would cut off the hamburger without any way to scroll
+   to it. Tighter gaps and a smaller logo bring it down to about 312px. */
+@media (max-width: 379px) {
+  .arc42-nav { gap: 0.5rem; }
+  .arc42-nav__logo img { height: 28px; }
+  .arc42-nav .arc42-lang,
+  .arc42-nav__toggle { margin-left: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
