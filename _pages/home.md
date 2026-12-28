@@ -89,6 +89,7 @@ Learn arc42 and modern software architecture straight from its creators — iSAQ
 
 ## Latest
 
+- The **Vietnamese** translation of arc42 is now available — thanks to [Hai Nguyen](https://github.com/h2nguyen)!
 - The **Turkish** and **Azerbaijani** translations of arc42 are now available — thanks to [tecnovy](https://tecnovy.com) and Nihad Jabrayilzade!
 - Our [merchandising shop](https://arc42.myspreadshop.de) is online: T-shirts, hoodies and other arc42-branded goodies.
 - [Software Architecture Foundation](/resources/?type=book) is ideal preparation for the iSAQB certification.

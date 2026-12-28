@@ -98,6 +98,12 @@
     - label: "GitHub"
       url: "https://github.com/pmattiollo"
 
+- name: "Hai Nguyen"
+  language: "Tiếng Việt"
+  links:
+    - label: "GitHub"
+      url: "https://github.com/h2nguyen"
+
 - name: "Selman Seref"
   language: "Türkçe"
   portrait: "/images/translators/selman-seref.webp"
